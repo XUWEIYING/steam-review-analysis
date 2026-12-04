@@ -1,0 +1,14 @@
+{
+  "source_working_rows": 50000,
+  "rows_with_at_least_one_review": 42446,
+  "rows_with_at_least_50_reviews": 13219,
+  "display_sample_rows": 5000,
+  "spearman_complete_case_rows": 42270,
+  "target_correlations": {
+    "total_reviews": -0.030288,
+    "avg_playtime": 0.017886,
+    "owners_mid": -0.001533,
+    "price_num": 0.001458
+  },
+  "scope_note": "Sequential 50,000-row working extract, not a representative sample of all Steam games. Associations are not causal."
+}
